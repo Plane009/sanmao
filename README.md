@@ -1,6 +1,6 @@
 # 三毛机场官网：最新地址与套餐价格
 
-三毛机场官网入口：[点击进入三毛机场官网](https://gw-1.xn--ehqx7tcnnope.com/#/register?code=VMxx6lp3)
+三毛机场官网入口：[点击进入三毛机场官网](https://aff.kitdude.com/sanmao)
 
 三毛机场提供年付、月付和不限时流量套餐，最低 ¥3/年，月付套餐 ¥5 起。所有套餐接入相同节点池，支持 ChatGPT 和主流流媒体，不限制设备数量，适合从轻量备用到每月 3,000 GB 大流量等不同需求。
 
@@ -63,7 +63,7 @@
 
 ### 三毛机场官网地址是什么？
 
-三毛机场官网入口为：[点击进入三毛机场官网](https://gw-1.xn--ehqx7tcnnope.com/#/register?code=VMxx6lp3)。
+三毛机场官网入口为：[点击进入三毛机场官网](https://aff.kitdude.com/sanmao)。
 
 ### 三毛机场最低多少钱？
 
@@ -87,4 +87,4 @@
 
 ## 进入三毛机场官网
 
-[点击进入三毛机场官网，查看全部套餐](https://gw-1.xn--ehqx7tcnnope.com/#/register?code=VMxx6lp3)
+[点击进入三毛机场官网，查看全部套餐](https://aff.kitdude.com/sanmao)
